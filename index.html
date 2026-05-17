@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="zh-Hant"><head>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-PNB9SXQL');</script>
+<!-- End Google Tag Manager -->
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;700;900&amp;family=Manrope:wght@300;400;600&amp;family=Inter:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "tertiary": "#f6f5ff",
+                    "on-background": "#e2e2e2",
+                    "surface-container-lowest": "#0e0e0e",
+                    "inverse-surface": "#e2e2e2",
+                    "secondary-fixed-dim": "#e6b4ff",
+                    "surface-container-low": "#1b1b1b",
+                    "on-tertiary-container": "#415aab",
+                    "surface": "#131313",
+                    "background": "#131313",
+                    "on-error-container": "#ffdad6",
+                    "surface-bright": "#393939",
+                    "primary-fixed-dim": "#e9c400",
+                    "on-primary-container": "#705e00",
+                    "on-surface": "#e2e2e2",
+                    "tertiary-fixed-dim": "#b6c4ff",
+                    "on-primary": "#3a3000",
+                    "on-secondary-fixed-variant": "#66288b",
+                    "inverse-primary": "#705d00",
+                    "surface-variant": "#353535",
+                    "error": "#ffb4ab",
+                    "on-error": "#690005",
+                    "on-secondary": "#4e0673",
+                    "secondary-container": "#692b8e",
+                    "surface-dim": "#131313",
+                    "on-secondary-fixed": "#30004a",
+                    "inverse-on-surface": "#303030",
+                    "secondary-fixed": "#f5d9ff",
+                    "error-container": "#93000a",
+                    "on-tertiary-fixed-variant": "#264191",
+                    "on-secondary-container": "#dea1ff",
+                    "outline": "#999077",
+                    "on-tertiary-fixed": "#00164e",
+                    "primary": "#fff6df",
+                    "surface-container": "#1f1f1f",
+                    "on-primary-fixed": "#221b00",
+                    "on-primary-fixed-variant": "#544600",
+                    "tertiary-fixed": "#dce1ff",
+                    "on-surface-variant": "#d0c6ab",
+                    "primary-container": "#ffd700",
+                    "surface-container-high": "#2a2a2a",
+                    "outline-variant": "#4d4732",
+                    "on-tertiary": "#05297a",
+                    "secondary": "#e6b4ff",
+                    "tertiary-container": "#d0d8ff",
+                    "primary-fixed": "#ffe16d",
+                    "surface-container-highest": "#353535",
+                    "surface-tint": "#e9c400"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Noto Serif TC", "serif"],
+                    "body": ["Manrope", "sans-serif"],
+                    "label": ["Inter", "sans-serif"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Manrope', sans-serif; }
+        h1, h2, h3, .serif { font-family: 'Noto Serif TC', serif; }
+        .glass-panel {
+            background: rgba(42, 42, 42, 0.6);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+        .celestial-glow {
+            background: radial-gradient(circle at center, rgba(147, 51, 234, 0.15) 0%, transparent 70%);
+        }
+        .gold-shimmer {
+            background: linear-gradient(135deg, #ffd700 0%, #ffe16d 50%, #e9c400 100%);
+        }
+        .logo-container {
+            width: 220px;
+            height: auto;
+            overflow: hidden;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 0 auto;
+        }
+        .logo-image {
+            width: 100%;
+            height: auto;
+            object-fit: contain;
+            filter: drop-shadow(0 0 10px rgba(233,196,0,0.3));
+        }
+        .divider {
+            height: 1px;
+            width: 100%;
+            background: linear-gradient(90deg, transparent, #e9c400, transparent);
+            position: relative;
+        }
+        .divider::after {
+            content: '✦';
+            position: absolute;
+            left: 50%;
+            top: 50%;
+            transform: translate(-50%, -50%);
+            background: #131313;
+            padding: 0 8px;
+            color: #e9c400;
+            font-size: 10px;
+        }
+    </style>
+      <style>
+    @keyframes fade-in {
+        from { opacity: 0; transform: translateY(20px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+    .animate-fade-in {
+        animation: fade-in 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+    #promo-modal {
+        background: linear-gradient(135deg, rgba(31, 31, 31, 0.95) 0%, rgba(78, 6, 115, 0.2) 100%);
+    }
+</style></head>
+<body class="bg-surface text-on-surface overflow-x-hidden"><div class="fixed top-0 left-0 right-0 z-[100] p-4 flex justify-center animate-fade-in" id="top-announcement">
+<div class="relative w-full max-w-6xl glass-panel border border-primary/40 rounded-xl p-0 shadow-[0_0_30px_rgba(233,196,0,0.1)] flex flex-col md:flex-row items-center overflow-hidden" style="background-color: rgba(25, 15, 35, 0.85);">
+<div class="absolute top-0 left-0 w-1 h-full bg-gradient-to-b from-primary via-primary-fixed-dim to-primary z-20"></div>
+<button class="absolute top-4 right-4 text-on-surface-variant hover:text-primary transition-colors z-30" onclick="document.getElementById('top-announcement').style.display='none'">
+<span class="material-symbols-outlined text-xl">close</span>
+</button>
+<div class="flex flex-col md:flex-row items-center w-full">
+<div class="relative flex-shrink-0 w-full md:w-[500pt] h-48 md:h-64 overflow-hidden">
+<img alt="Mystical Oracle" class="w-full h-full object-cover opacity-90" src="https://i.ibb.co/HLHDnsps/image.png"/>
+<div class="absolute inset-0 bg-gradient-to-r from-transparent via-transparent to-[rgba(25,15,35,0.85)] hidden md:block"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-[rgba(25,15,35,0.85)] via-transparent to-transparent md:hidden"></div>
+</div>
+<div class="flex flex-col md:flex-row items-center justify-between w-full p-6 md:p-10 gap-6">
+<div class="text-center md:text-left">
+<h3 class="text-xl md:text-3xl font-bold text-primary serif tracking-[0.2em] uppercase mb-2">
+                    ATG古神巴風特
+                </h3>
+<p class="text-sm md:text-base text-on-surface-variant serif opacity-90 max-w-md">
+                    暗黑神話萬倍爆擊，火焰之力全面覺醒。連消機制與倍率堆疊同步強化，爆發節奏全面升級。
+                </p>
+</div>
+<a class="whitespace-nowrap px-10 py-4 bg-primary-container text-on-primary-container rounded-full serif font-bold tracking-widest hover:bg-primary hover:text-on-primary transition-all duration-300 active:scale-95 shadow-[0_0_20px_rgba(233,196,0,0.3)]" href="https://lin.ee/oFrrzUG" target="_blank">
+            搶先卡位
+        </a>
+</div>
+</div>
+</div>
+</div>
+</head>
+<body class="bg-surface text-on-surface overflow-x-hidden">
+
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PNB9SXQL"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+      
+<!-- Global Background Elements -->
+<div class="fixed inset-0 pointer-events-none z-0">
+<div class="absolute top-[-10%] left-[-5%] w-[60%] h-[60%] bg-secondary-container/10 rounded-full blur-[120px]"></div>
+<div class="absolute bottom-[-10%] right-[-5%] w-[50%] h-[50%] bg-primary-container/5 rounded-full blur-[120px]"></div>
+<div class="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/stardust.png')] opacity-20"></div>
+</div>
+<main class="relative z-10">
+<!-- Hero Section -->
+<section class="min-h-screen flex flex-col items-center justify-center px-4 md:px-6 pt-8 pb-12 max-w-7xl mx-auto text-center">
+<div class="mb-4 flex flex-col items-center gap-0">
+<div class="logo-container max-w-[200px] md:max-w-[300px]">
+<img src="https://i.ibb.co/5hNBDsf9/logo.png" 
+alt="logo" border="0" />
+</div>
+<h1 class="text-4xl md:text-7xl font-black mt-2 mb-3 tracking-widest bg-gradient-to-b from-primary to-primary-fixed-dim bg-clip-text text-transparent serif">
+                    天機預言所
+                </h1>
+<div class="w-48 md:w-64 mx-auto mb-2">
+<div class="divider"></div>
+</div>
+<div class="text-[10px] md:text-sm tracking-[0.3em] text-primary-fixed uppercase serif mt-2 font-bold">
+                    星座 ｜ 八字 ｜ 塔羅
+                </div>
+</div>
+<p class="text-xs sm:text-sm md:text-xl text-on-surface-variant max-w-2xl font-light mb-8 md:mb-12 leading-relaxed serif px-4 opacity-80">
+                步入靜謐的檔案館，解讀星辰的運行、五行的平衡與秘法的智慧。
+            </p>
+<!-- Grid Container -->
+<div class="w-full max-w-5xl grid grid-cols-3 gap-2 sm:gap-4 md:gap-8 mt-4 items-end">
+<!-- Card 1: Horoscopes -->
+<a class="group relative block overflow-hidden rounded-lg md:rounded-xl bg-surface-container-low transition-all duration-700 hover:-translate-y-2 md:hover:-translate-y-4 aspect-[1/2.8] md:aspect-[1/3.5]" href="https://oracle-n.vercel.app/">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover transition-scale duration-700 group-hover:scale-110 opacity-60" data-alt="Deep purple cosmic nebula" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCgV7K4-Ee7MjPdJRyv-_Mz9zKB-et1KV9zhCIcYSh-Tf2PxYjSqUjp0Ud41tJ5CAJxEXJixPBTO99ZsbKIiHXUe6GcGAtZTCC6O44efML04Yfx8HXT6SPNInoICep8sEn9VmBZmEcGl8rErxWfqYbE08hgDMtkyv_qTFq2SGu3LQogDIJFHbcgM4I1hurQbwCsMMcRNJ6lb1CWa9ZRca4mCj8ImT5s35TMOc5IHb33se51NC_3Jov3CTFZ_8fdYs-Gge5cYEdG3xGR"/>
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-transparent to-transparent opacity-90"></div>
+<div class="absolute inset-0 p-2 md:p-8 flex flex-col justify-end text-left z-10">
+<span class="text-primary-fixed text-[8px] md:text-sm font-label tracking-tighter md:tracking-widest mb-1 md:mb-2 block uppercase">Horoscopes</span>
+<h3 class="text-[12px] sm:text-base md:text-3xl font-bold text-on-surface leading-tight">星座運勢</h3>
+<div class="mt-2 md:mt-4 flex items-center bg-primary/10 border border-primary/30 rounded-full px-2 py-0.5 group-hover:bg-primary-container group-hover:text-on-primary-container transition-all w-fit group-hover:text-black active:bg-primary-container active:text-on-primary-container">
+<span class="md:text-xs text-primary-fixed mr-1 md:mr-2 font-label tracking-wider whitespace-nowrap transition-opacity text-[9px] group-hover:text-black group-active:text-black">立即占卜</span>
+<span class="material-symbols-outlined text-[10px] md:text-xl group-hover:text-black group-active:text-black">north_east</span>
+</div>
+</div>
+</a>
+<!-- Card 2: Natal Charts -->
+<a class="group relative block overflow-hidden rounded-lg md:rounded-xl bg-surface-container-low transition-all duration-700 hover:-translate-y-2 md:hover:-translate-y-4 aspect-[1/2.8] md:aspect-[1/3.5]" href="https://bazi1-n.vercel.app/">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover transition-scale duration-700 group-hover:scale-110 opacity-70" data-alt="Intricate golden astrolabe" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA8RHndUgE5RvngOvspR7YUauwPKKis7sWtKmqWlfjovHrn_IqiD5B8_jedlfZ86G9jNfKhths9sgDqS2L21B_fD6lcYO1kt9F6RVdXKTTfW6wsBVT7KycjlRefrriw5_XTf_OP0ZeE0tNOOwfv1y-VIU91IIyikX4FFMhv6-BnouYm-NM9SZPFgKBDTqQTIDKt9BRJIEfvEYB7TtOhNZZvpD_dLFaErmIH2gXedZ-EetGwp4_ow8BwzGJ1Bud-n7SSeMVke5dqVlkK"/>
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-transparent to-transparent opacity-90"></div>
+<div class="absolute inset-0 p-2 md:p-8 flex flex-col justify-end text-left z-10">
+<span class="text-primary-fixed text-[8px] md:text-sm font-label tracking-tighter md:tracking-widest mb-1 md:mb-2 block uppercase">Natal Charts</span>
+<h3 class="text-[12px] sm:text-base md:text-3xl font-bold text-on-surface leading-tight">八字命盤</h3>
+<div class="mt-2 md:mt-4 flex items-center bg-primary/10 border border-primary/30 rounded-full px-2 py-0.5 group-hover:bg-primary-container group-hover:text-on-primary-container transition-all w-fit group-hover:text-black active:bg-primary-container active:text-on-primary-container">
+<span class="md:text-xs text-primary-fixed mr-1 md:mr-2 font-label tracking-wider whitespace-nowrap transition-opacity text-[9px] group-hover:text-black group-active:text-black">立即占卜</span>
+<span class="material-symbols-outlined text-[10px] md:text-xl group-hover:text-black group-active:text-black">north_east</span>
+</div>
+</div>
+</a>
+<!-- Card 3: Tarot -->
+<a class="group relative block overflow-hidden rounded-lg md:rounded-xl bg-surface-container-low transition-all duration-700 hover:-translate-y-2 md:hover:-translate-y-4 aspect-[1/2.8] md:aspect-[1/3.5]" href="https://tarot-n.vercel.app/">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover transition-scale duration-700 group-hover:scale-110 opacity-60" data-alt="Mystical tarot cards" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCfekcM3LjIqhSWLpwUZeP7nqT7IqJKY3qARpVJz3ywHw9FS_ESKgxDtjyvGBd12tFSmlwGdciAxH12fUTLqEaFjbshHNEzLW1b_-bkBQTMU6hiZi3UiOxu-XNV7jQz2tFcgj1Uge6ivYIkJVZzxiq8uNbB5EyibFRZme2Zm5ytzDw8BOykpHnTpsXjDIxYgzMxlEyIWSwLaj11sBkfVA1iLARY6n7d96SyLag66xKxnLJDK1U91FwhTKaO0rCZXZtr4G3-0c21P5l3"/>
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-transparent to-transparent opacity-90"></div>
+<div class="absolute inset-0 p-2 md:p-8 flex flex-col justify-end text-left z-10">
+<span class="text-primary-fixed text-[8px] md:text-sm font-label tracking-tighter md:tracking-widest mb-1 md:mb-2 block uppercase">Tarot Wisdom</span>
+<h3 class="text-[12px] sm:text-base md:text-3xl font-bold text-on-surface leading-tight">命運塔羅</h3>
+<div class="mt-2 md:mt-4 flex items-center bg-primary/10 border border-primary/30 rounded-full px-2 py-0.5 group-hover:bg-primary-container group-hover:text-on-primary-container transition-all w-fit group-hover:text-black active:bg-primary-container active:text-on-primary-container">
+<span class="md:text-xs text-primary-fixed mr-1 md:mr-2 font-label tracking-wider whitespace-nowrap transition-opacity text-[9px] group-hover:text-black group-active:text-black">立即占卜</span>
+<span class="material-symbols-outlined text-[10px] md:text-xl group-hover:text-black group-active:text-black">north_east</span>
+</div>
+</div>
+</a>
+</div>
+</section>
+<!-- Wisdom Section -->
+<section class="w-full max-w-5xl mx-auto px-4"><a class="block" href="https://lin.ee/oFrrzUG" target="_blank">
+<div class="glass-panel border border-primary/30 rounded-xl overflow-hidden relative group shadow-[0_0_50px_rgba(105,43,142,0.15)]">
+<div class="relative w-full aspect-[32/3] md:aspect-[96/9]" id="banner-carousel">
+<!-- Carousel Item 1 -->
+<div class="carousel-item absolute inset-0 opacity-100 transition-opacity duration-1000 ease-in-out">
+<img alt="Banner 1" class="w-full h-full object-cover" src="https://i.ibb.co/Jw2qwt6H/7.jpg"/>
+</div>
+<!-- Carousel Item 2 -->
+<div class="carousel-item absolute inset-0 opacity-0 transition-opacity duration-1000 ease-in-out">
+<img alt="Banner 2" class="w-full h-full object-cover" src="https://i.ibb.co/67mtXKvX/8.jpg"/>
+</div>
+<!-- Carousel Item 3 -->
+<div class="carousel-item absolute inset-0 opacity-0 transition-opacity duration-1000 ease-in-out">
+<img alt="Banner 3" class="w-full h-full object-cover" src="https://i.ibb.co/DHB0WpH6/9.jpg"/>
+</div>
+<!-- Overlay for mystical theme consistency -->
+<div class="absolute inset-0 bg-gradient-to-t from-surface/20 to-transparent pointer-events-none"></div>
+</div>
+</div>
+</a>
+<script>
+  (function() {
+    let currentIndex = 0;
+    const items = document.querySelectorAll('#banner-carousel .carousel-item');
+    const totalItems = items.length;
+
+    function showNextItem() {
+      items[currentIndex].classList.replace('opacity-100', 'opacity-0');
+      currentIndex = (currentIndex + 1) % totalItems;
+      items[currentIndex].classList.replace('opacity-0', 'opacity-100');
+    }
+
+    setInterval(showNextItem, 5000);
+  })();
+</script></section><section class="py-24 px-6 relative">
+<div class="max-w-4xl mx-auto text-center">
+<div class="w-px h-24 bg-gradient-to-b from-transparent via-primary/50 to-transparent mx-auto mb-12"></div>
+<h2 class="text-3xl md:text-5xl font-bold text-on-surface mb-8 serif leading-tight">
+                    為現代靈魂提供的星際指引
+                </h2>
+<p class="text-lg md:text-2xl text-on-surface-variant leading-[2] serif text-justify md:text-center px-4">
+                    天機預言所連接了古代占卜與現代生活。無論您是在尋求愛情、事業或個人成長的啟發，我們都能提供您深層的冥想見解。在這裡，古老的星學不再是遙不可及的神秘學，而是與您的呼吸同步的生命指南。
+                </p>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-stone-950 w-full border-t border-amber-900/10 pt-24 pb-12 px-12 mt-20 bg-gradient-to-t from-purple-950/10 to-transparent">
+<div class="max-w-7xl mx-auto flex flex-col items-center text-center">
+<div class="flex flex-wrap justify-center gap-8 mb-12">
+<a class="font-serif text-stone-500 hover:text-amber-200 transition-all duration-500 text-sm" href="#">隱私條款</a>
+<a class="font-serif text-stone-500 hover:text-amber-200 transition-all duration-500 text-sm" href="#">命理服務</a>
+</div>
+<div class="h-px w-32 bg-amber-900/20 mb-8"></div>
+<p class="font-serif text-stone-300 antialiased opacity-60 text-[10px] md:text-sm tracking-widest">
+                © 2024 THE CELESTIAL CURATOR. 萬物皆有定數。
+            </p>
+</div>
+</footer>
+      <div class="fixed bottom-6 right-6 z-50 max-w-[320px] w-[90vw] glass-panel border border-primary/40 rounded-xl p-6 shadow-2xl transition-all duration-500 animate-fade-in translate-y-0 opacity-100" id="promo-modal">
+<button class="absolute top-3 right-3 text-on-surface-variant hover:text-primary transition-colors" onclick="document.getElementById('promo-modal').style.display='none'">
+<span class="material-symbols-outlined text-lg">close</span>
+</button>
+<div class="flex flex-col gap-3">
+<div class="flex items-center gap-2 text-primary-fixed mb-1">
+<span class="material-symbols-outlined text-sm">🎲</span>
+<span class="text-[10px] tracking-[0.2em] uppercase font-bold serif">Kingston Online</span>
+</div>
+<h3 class="text-xl md:text-2xl font-bold text-primary serif leading-tight">
+            挑戰你的神運氣
+        </h3>
+<p class="text-sm text-on-surface-variant leading-relaxed serif opacity-90">
+            開版即玩免先儲，千倍賠率一觸即發。
+        </p>
+<a class="mt-2 w-full py-3 px-4 bg-primary/20 border border-primary/40 text-primary-fixed text-center rounded-lg serif font-bold tracking-widest hover:bg-primary-container hover:text-on-primary-container transition-all duration-300 active:scale-[0.98]" href="https://lin.ee/oFrrzUG" target="_blank">
+            立即加入
+        </a>
+</div>
+</body></html>
